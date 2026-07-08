@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MusicRecommendationApp.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7dc4d989ce0dac54ef1ff4e114c0df135f7d425")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+040783d8a7893b42280366a37d6e63258df6c2d1")]
 [assembly: System.Reflection.AssemblyProductAttribute("MusicRecommendationApp.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MusicRecommendationApp.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
