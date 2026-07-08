@@ -27,6 +27,8 @@ if (app.Environment.IsDevelopment())
 }
 else
 {
+    // In production, allow requests from the same domain (SPA is served from same origin)
+    app.UseCors("DevCors");
     app.UseExceptionHandler("/Home/Error");
     app.UseHsts();
 }
@@ -46,7 +48,7 @@ app.MapControllerRoute(
     name: "api",
     pattern: "api/{controller}/{action=Index}/{id?}");
 
-//  REMOVED MapFallbackToFile — no wwwroot/index.html exists yet
-// Add this back ONLY after you build and copy your React app into wwwroot
+// Serve the React SPA - fallback to index.html for all non-API routes
+app.MapFallbackToFile("index.html");
 
 app.Run();
