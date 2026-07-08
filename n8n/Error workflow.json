@@ -1,0 +1,108 @@
+{
+  "name": "Error workflow",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "d3ab2dc7-2879-4086-8a24-d815f07caf58",
+      "name": "Error Trigger"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1td4jmQtayXdGtw1NBPtbjETa2PJAdHqyvzI1Ga7O6Ew",
+          "mode": "list",
+          "cachedResultName": "weather forecast",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1td4jmQtayXdGtw1NBPtbjETa2PJAdHqyvzI1Ga7O6Ew/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 338818379,
+          "mode": "list",
+          "cachedResultName": "Errors",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1td4jmQtayXdGtw1NBPtbjETa2PJAdHqyvzI1Ga7O6Ew/edit#gid=338818379"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Datetime": "={{ $now }}",
+            "Error Message": "={{ $json.execution.error.message }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Datetime",
+              "displayName": "Datetime",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Error Message",
+              "displayName": "Error Message",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        208,
+        0
+      ],
+      "id": "34db4b41-83dd-4a4f-a3a5-030ee4eab811",
+      "name": "Append row in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "3tc6vf6khBUiEeK6",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "ca3562a4-3a4f-499f-97a9-f477d9f49856",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "a26d5dceeca0a9264e7518e508fcdaee8181ad0222913fe512db4bf3f7265ba3"
+  },
+  "nodeGroups": [],
+  "id": "Utn6skBqVzu09jHW",
+  "tags": []
+}
