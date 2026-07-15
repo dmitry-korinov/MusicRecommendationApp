@@ -93,6 +93,13 @@
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
 
+### Scope Boundaries *(mandatory)*
+
+- **SB-001**: In-scope changes MUST be listed explicitly.
+- **SB-002**: Out-of-scope changes MUST be listed explicitly.
+- **SB-003**: Any production hardening work MUST cite the requirement that mandates it.
+- **SB-004**: Expected file/component impact MUST be stated before implementation.
+
 *Example of marking unclear requirements:*
 
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]

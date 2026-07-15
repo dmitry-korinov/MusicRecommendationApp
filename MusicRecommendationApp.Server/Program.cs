@@ -1,3 +1,5 @@
+using Microsoft.Extensions.Options;
+
 var builder = WebApplication.CreateBuilder(args);
 
 //  Add Distributed Memory Cache and Session Services
@@ -11,6 +13,11 @@ builder.Services.AddSession(options =>
 });
 
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddSingleton<IValidateOptions<FoundryAgentOptions>, FoundryAgentOptionsValidator>();
+builder.Services.AddOptions<FoundryAgentOptions>()
+    .Bind(builder.Configuration.GetSection(FoundryAgentOptions.SectionName))
+    .ValidateOnStart();
 
 // Dependency injection
 builder.Services.AddScoped<IAISearchService, AISearchService>();

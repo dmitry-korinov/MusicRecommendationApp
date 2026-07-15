@@ -6,6 +6,7 @@ using Azure.AI.Projects;
 using Azure.AI.Projects.Agents;
 using Azure.Identity;
 using Microsoft.Extensions.VectorData;
+using Microsoft.Extensions.Options;
 using OpenAI.Responses;
 
 public class MusicAgent : IMusicAgent
@@ -16,15 +17,13 @@ public class MusicAgent : IMusicAgent
     
     private readonly IAISearchService _aiSearchService;
 
-    public MusicAgent(IConfiguration configuration, IAISearchService aiSearchService)
+    public MusicAgent(IOptions<FoundryAgentOptions> options, IAISearchService aiSearchService)
     {   
+        FoundryAgentOptions settings = options.Value;
         _aiSearchService = aiSearchService;
-        _projectEndpoint = configuration["FoundryAgent:ProjectEndpoint"]
-            ?? throw new InvalidOperationException("FoundryAgent:ProjectEndpoint is not configured.");
-        _agentName = configuration["FoundryAgent:AgentName"]
-            ?? throw new InvalidOperationException("FoundryAgent:AgentName is not configured.");
-        _agentVersion = configuration["FoundryAgent:AgentVersion"]
-            ?? throw new InvalidOperationException("FoundryAgent:AgentVersion is not configured.");
+        _projectEndpoint = settings.ProjectEndpoint;
+        _agentName = settings.AgentName;
+        _agentVersion = settings.AgentVersion;
     }
 
     public async Task<MusicAgentReply> Ask(string userQuery, string conversationId)
@@ -70,7 +69,6 @@ public class MusicAgent : IMusicAgent
             .GetProjectResponsesClientForAgent(agentReference, conversation.Id);
 
 #pragma warning disable OPENAI001
-        //ResponseResult response = responseClient.CreateResponse(userQuery);
         ResponseResult response = responseClient.CreateResponse(stringBuilder.ToString());
 #pragma warning restore OPENAI001
 

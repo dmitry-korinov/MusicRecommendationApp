@@ -1,50 +1,96 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+- Version change: template-initialized -> 1.0.0
+- Modified principles:
+	- Principle slot 1 -> I. Spec-Scoped Changes Only
+	- Principle slot 2 -> II. Test Project Intent
+	- Principle slot 3 -> III. Deterministic Verification
+	- Principle slot 4 -> IV. Minimal Surface Area
+	- Principle slot 5 -> V. Traceable Decisions
+- Added sections:
+	- Section slot 2 -> Operating Constraints
+	- Section slot 3 -> Workflow & Quality Gates
+- Removed sections: None
+- Templates requiring updates:
+	- ✅ .specify/templates/plan-template.md
+	- ✅ .specify/templates/spec-template.md
+	- ✅ .specify/templates/tasks-template.md
+	- ✅ .specify/templates/commands/*.md (not present; no action required)
+- Follow-up TODOs: None
+-->
+
+# MusicRecommendationApp Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Scoped Changes Only
+All implementation changes MUST be directly required by the active spec and plan.
+Any change outside explicitly documented scope is prohibited unless the spec is
+amended first.
+Rationale: Prevents scope creep and protects project stability.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Test Project Intent
+This repository is a test project. Teams MUST optimize for clarity and fast
+iteration over production hardening unless a specific spec explicitly requires
+hardening work.
+Rationale: Keeps effort aligned with learning and validation goals.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Deterministic Verification
+Each delivered story MUST define concrete acceptance scenarios and a repeatable
+verification method (manual or automated). If tests are requested by the spec,
+those tests MUST fail before implementation and pass before completion.
+Rationale: Makes completion criteria objective and auditable.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Minimal Surface Area
+Changes MUST be limited to the smallest file and code footprint needed to satisfy
+requirements. Refactors, dependency churn, and broad style rewrites are forbidden
+unless explicitly required by the same spec.
+Rationale: Reduces regression risk and review complexity.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Traceable Decisions
+Plans, specs, and tasks MUST state why each non-trivial change is necessary and
+identify affected files or components. Ambiguous requirements MUST be marked with
+explicit clarification notes before implementation.
+Rationale: Ensures decisions remain reviewable and reproducible.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Operating Constraints
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+- Target architecture for implementation work is the existing
+	MusicRecommendationApp solution structure.
+- New infrastructure, services, or external integrations MUST NOT be introduced
+	unless explicitly required by the active spec.
+- Performance, security, and reliability enhancements are optional by default and
+	become mandatory only when directly listed in requirements.
+- Documentation updates MUST focus on changed behavior only.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Workflow & Quality Gates
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+1. Spec MUST define user scenarios, explicit in-scope work, and explicit
+	 out-of-scope boundaries.
+2. Plan MUST pass Constitution Check gates before design or implementation begins.
+3. Tasks MUST map to user stories and show exact file paths for implementation.
+4. Before completion, verification evidence MUST demonstrate acceptance scenarios
+	 for each completed story.
+5. Any work that violates Principles I-IV MUST be blocked until scope is updated.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution is authoritative for planning and implementation decisions in
+this repository.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+Amendment procedure:
+1. Propose amendment in a documented change request.
+2. Map affected principles and templates.
+3. Approve amendment before implementation relying on new rules.
+
+Versioning policy:
+- MAJOR: Removes or redefines a principle in a backward-incompatible way.
+- MINOR: Adds a principle/section or materially expands governance requirements.
+- PATCH: Clarifies wording without changing governance intent.
+
+Compliance review expectations:
+- Every plan MUST include a Constitution Check against active principles.
+- Every task list MUST preserve spec-scoped boundaries.
+- Reviews MUST reject changes lacking traceability to spec requirements.
+
+**Version**: 1.0.0 | **Ratified**: 2026-07-15 | **Last Amended**: 2026-07-15
