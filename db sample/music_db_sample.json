@@ -1,0 +1,1001 @@
+[
+  {
+    "artist_name": "Lunar Frequency",
+    "release_name": "The Kinetic Gravity",
+    "release_date": "2023-04-12",
+    "description": "A haunting experiment combining industrial rhythms and vintage synthesizers, capturing the isolation of forgotten spaces.",
+    "reviews": [
+      "This project borrows heavily from early Kraftwerk and Depeche Mode, but the mixing is a bit muddy. The basslines are incredibly driving though, saving the weaker tracks.",
+      "An outstanding achievement in retro-futurism that feels deeply personal."
+    ],
+    "tags": ["synthwave", "post-punk", "darkwave", "bleak", "retro-futurism"]
+  },
+  {
+    "artist_name": "Prism Orbit",
+    "release_name": "Solitude of Dystopian",
+    "release_date": "2021-08-19",
+    "description": "An acoustic framework of melancholic strings and tape loop crackles, reflecting on late-night reflections in a quiet room.",
+    "reviews": [
+      "Honestly, this is quite boring and repetitive. It feels like generic elevator jazz trying to pass as experimental avant-garde.",
+      "There is a massive Pink Floyd and progressive rock influence here, especially in the long, sweeping guitar solos. It really draws you into a cozy yet melancholy space."
+    ],
+    "tags": ["jazz", "progressive rock", "ambient", "cozy", "melancholy"]
+  },
+  {
+    "artist_name": "Aether Theory",
+    "release_name": "The Silent Reverie",
+    "release_date": "2019-11-05",
+    "description": "A lush sonic tapestry built from outdoor field recordings and warm guitar swells, illustrating memories of ancient forests.",
+    "reviews": [],
+    "tags": ["ambient", "drone", "cinematic", "ethereal", "minimalist"]
+  },
+  {
+    "artist_name": "Static Ensemble",
+    "release_name": "Entropy of Infinite",
+    "release_date": "2024-10-22",
+    "description": "A heavy blend of complex drum patterns and glitched modular bleeps, capturing the anxiety of digital landscapes.",
+    "reviews": [
+      "If you like Aphex Twin or early Autechre, this is an absolute must-listen. The rhythmic complexity is staggering.",
+      "It starts strong but quickly devolves into self-indulgent noise. I appreciate the experimental direction, but it is a painful, unlistenable mess by track four."
+    ],
+    "tags": ["glitch-hop", "electronic", "experimental", "complex", "chaotic"]
+  },
+  {
+    "artist_name": "Subtle Project",
+    "release_name": "The Forgotten Horizon",
+    "release_date": "2022-03-01",
+    "description": "A minimal collection of solo grand piano and soft room-tone hums, representing the concept of infinite vastness.",
+    "reviews": [
+      "There are some lovely, quiet jazz structures hiding under these ambient keys."
+    ],
+    "tags": ["jazz", "ambient", "minimalist", "cozy", "introspective"]
+  },
+  {
+    "artist_name": "Neon Drift",
+    "release_name": "Resonance of BitterSweet",
+    "release_date": "2020-07-14",
+    "description": "A retro wave of driving basslines and neon-tinted keyboard melodies, recalling late-night drives through foggy cities.",
+    "reviews": [
+      "This sounds exactly like a generic 80s movie soundtrack reject. It relies far too much on nostalgia rather than writing interesting melodies.",
+      "The vocals on this track have a distinct, haunting Depeche Mode-like baritone. It is a solid, albeit predictable, darkwave release.",
+      "Perfect for driving through the city at midnight."
+    ],
+    "tags": ["synthwave", "darkwave", "post-punk", "nostalgic", "retro-futurism"]
+  },
+  {
+    "artist_name": "Rust Wave",
+    "release_name": "The Gritty Decay",
+    "release_date": "2025-01-30",
+    "description": "A harsh landscape of distorted vocals and slow-tempo doom-laden guitars, exploring the collapse of modern architecture.",
+    "reviews": [
+      "I hear a lot of early Swans and noise rock in these crushing guitar riffs. It is intensely bleak and exhausting, but incredibly rewarding if you survive it."
+    ],
+    "tags": ["noise rock", "experimental", "gritty", "bleak", "sad"]
+  },
+  {
+    "artist_name": "Infinite Symphony",
+    "release_name": "The Cozy Echoes",
+    "release_date": "2018-05-11",
+    "description": "A warm blanket of acoustic fingerpicking, hushed whispers, and faint wooden crackles, channeling the comfort of childhood bedrooms.",
+    "reviews": [
+      "The beautiful Canterbury scene folk elements really shine through here. It feels like sitting by a warm fire on a rainy autumn evening.",
+      "While pleasant, it is a bit too soft and lightweight to leave a lasting impression."
+    ],
+    "tags": ["indie folk", "Canterbury scene", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Solar Echo",
+    "release_name": "Void of Vibrant",
+    "release_date": "2023-09-25",
+    "description": "An energetic collision of bright indie melodies and sweeping orchestral arrangements, celebrating the warmth of summer mornings.",
+    "reviews": [],
+    "tags": ["dream pop", "indie folk", "warm", "ethereal", "optimistic"]
+  },
+  {
+    "artist_name": "Velvet Orbit",
+    "release_name": "The Subterranean Monolith",
+    "release_date": "2021-02-08",
+    "description": "A subterranean drone constructed with heavy brass instruments and echoing metal strikes, echoing within flooded caves.",
+    "reviews": [
+      "This is essentially just low-frequency hums for forty minutes, and I am completely obsessed with it.",
+      "It has a very cinematic, dark sci-fi movie feel, akin to the Dune soundtrack. However, it lacks any rhythmic hook to keep casual listeners engaged."
+    ],
+    "tags": ["drone", "cinematic", "experimental", "hypnotic", "complex"]
+  },
+  {
+    "artist_name": "Ghost Collective",
+    "release_name": "The Coastal Horizon",
+    "release_date": "2020-12-04",
+    "description": "A gentle ambient flow of soft ocean-wave recordings and bright electric piano, mimicking the movement of tidal pools.",
+    "reviews": [
+      "Reminds me immensely of Boards of Canada's warmer ambient moments.",
+      "A beautifully clean and minimalist trip-hop escape. The jazz-infused rhodes piano chords are absolute bliss."
+    ],
+    "tags": ["ambient", "trip-hop", "jazz", "minimalist", "cozy"]
+  },
+  {
+    "artist_name": "Crystalline Engine",
+    "release_name": "The Melancholy Horizon",
+    "release_date": "2022-06-15",
+    "description": "A delicate puzzle of complex math-rock guitar tapping and syncopated snare cracks, interpreting the structure of crystals.",
+    "reviews": [
+      "This band clearly grew up listening to King Crimson and American Football. The odd time signatures are complex but remarkably catchy.",
+      "The drumming is phenomenal, though the guitar work gets a bit too repetitive by the end."
+    ],
+    "tags": ["math rock", "progressive rock", "complex", "experimental", "introspective"]
+  },
+  {
+    "artist_name": "Glitch Theory",
+    "release_name": "The Kinetic Monolith",
+    "release_date": "2024-03-29",
+    "description": "A rhythmic assembly of chopped vocal phrases, digital dropouts, and heavy synthetic subs, translating urban movement.",
+    "reviews": [
+      "An aggressive, post-industrial nightmare that sounds like a glitchy Nine Inch Nails record."
+    ],
+    "tags": ["electronic", "glitch-hop", "gritty", "experimental", "complex"]
+  },
+  {
+    "artist_name": "Aether Ghost",
+    "release_name": "The Ethereal Decay",
+    "release_date": "2019-04-10",
+    "description": "An ethereal shoegaze wall of sound with heavily delayed guitars and soaring distant vocals, embodying the feeling of zero gravity.",
+    "reviews": [
+      "I can barely hear the vocals over the wall of fuzz, which is exactly how good shoegaze should be.",
+      "Strong My Bloody Valentine vibes but without the same songwriting chops. It's a decent effort but nothing you haven't heard before."
+    ],
+    "tags": ["shoegaze", "dream pop", "ethereal", "sad", "melancholy"]
+  },
+  {
+    "artist_name": "Lunar Symphony",
+    "release_name": "The Silent Entropy",
+    "release_date": "2025-11-18",
+    "description": "A cinematic progression of solo cello and deep sub-bass drones, soundtracking the end of a long voyage.",
+    "reviews": [
+      "It is a heartbreakingly bleak record that reminds me of Max Richter's sadder scores."
+    ],
+    "tags": ["drone", "cinematic", "bleak", "sad", "melancholy"]
+  },
+  {
+    "artist_name": "Solar Project",
+    "release_name": "Resonance of Kinetic",
+    "release_date": "2018-09-02",
+    "description": "A bright synthwave journey utilizing upbeat arpeggiators and retro drum machines, imagining virtual racing tracks.",
+    "reviews": [],
+    "tags": ["synthwave", "electronic", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Subtle Drift",
+    "release_name": "The Cozy Reverie",
+    "release_date": "2022-07-27",
+    "description": "A relaxed lo-fi beat collection blended with vinyl crackle and distant jazz trumpet, perfect for study sessions.",
+    "reviews": [
+      "Perfect, warm background music for studying or drinking coffee on a rainy Sunday morning.",
+      "The jazz trumpet addition really makes this stand out from the endless ocean of generic lo-fi beats."
+    ],
+    "tags": ["lo-fi", "jazz", "cozy", "warm", "introspective"]
+  },
+  {
+    "artist_name": "Infinite Wave",
+    "release_name": "Void of Forgotten",
+    "release_date": "2020-03-15",
+    "description": "A darkwave ritual utilizing analog synthesizers, deep bass pads, and whispered poetry, looking into hidden memories.",
+    "reviews": [
+      "The goth-rock energy is incredibly strong here, sounding like a forgotten Sisters of Mercy b-side."
+    ],
+    "tags": ["darkwave", "post-punk", "gritty", "bleak", "sad"]
+  },
+  {
+    "artist_name": "Static Echo",
+    "release_name": "The Dystopian Gravity",
+    "release_date": "2021-10-09",
+    "description": "A heavy industrial post-rock wall built from pounding tribal percussion and screaming distorted guitars, conveying systemic failure.",
+    "reviews": [
+      "This sounds like Godspeed You! Black Emperor collaborating with a noise rock band. It is highly cinematic, chaotic, and deeply unsettling.",
+      "The sheer noise and distortion gets exhausting after a while, with very little melodic payoff."
+    ],
+    "tags": ["post-rock", "noise rock", "experimental", "chaotic", "gritty"]
+  },
+  {
+    "artist_name": "Prism Drift",
+    "release_name": "The Warm Horizon",
+    "release_date": "2023-01-22",
+    "description": "An acoustic folk arrangement featuring slide guitars, harmonicas, and warm campfire field recordings, documenting journeying west.",
+    "reviews": [],
+    "tags": ["indie folk", "warm", "nostalgic", "cozy"]
+  },
+  {
+    "artist_name": "Velvet Theory",
+    "release_name": "The Ethereal Echoes",
+    "release_date": "2024-08-04",
+    "description": "A dream-pop fantasy built around celestial synthesizers, sparkling bells, and floating soprano vocal harmonies, dreaming of stars.",
+    "reviews": [
+      "A stunning, ethereal dream-pop gem that sounds like Cocteau Twins performing in a cathedral.",
+      "The vocals are absolutely angelic, though the backing instrumentation is a bit generic."
+    ],
+    "tags": ["dream pop", "ethereal", "cozy", "warm"]
+  },
+  {
+    "artist_name": "Crystalline Ensemble",
+    "release_name": "The Introspective Entropy",
+    "release_date": "2019-05-14",
+    "description": "A minimal modern classical study with repeating violin figures and deep electronic subs, exploring mathematical constants.",
+    "reviews": [
+      "Very intellectual, minimalist progressive rock without the guitars. It's fascinating, complex, and incredibly hypnotic."
+    ],
+    "tags": ["minimalist", "complex", "progressive rock", "experimental", "introspective"]
+  },
+  {
+    "artist_name": "Aether Ensemble",
+    "release_name": "The Coastal Solitude",
+    "release_date": "2020-08-25",
+    "description": "An ambient soundscape of gentle seaside guitar strums and distant lighthouse foghorns, representing quiet harbors.",
+    "reviews": [
+      "A lovely minimalist record that really captures the lonely, beautiful essence of a coastal morning."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "ethereal"]
+  },
+  {
+    "artist_name": "Lunar Orbit",
+    "release_name": "The Gritty Symphony",
+    "release_date": "2022-11-11",
+    "description": "A dark fusion of industrial techno kickdrums and classical acoustic instruments, interpreting the contrast of factories and nature.",
+    "reviews": [
+      "This is a wild, experimental blend of industrial noise and orchestral strings that shouldn't work, but absolutely does.",
+      "It gets a bit too chaotic and abrasive during the midsection, making it a difficult casual listen."
+    ],
+    "tags": ["darkwave", "noise rock", "experimental", "gritty", "complex"]
+  },
+  {
+    "artist_name": "Solar Frequency",
+    "release_name": "Symphony of Silent",
+    "release_date": "2021-04-30",
+    "description": "A serene collection of quiet acoustic instruments and soft, breathing synthesizer pads, celebrating early morning stillness.",
+    "reviews": [],
+    "tags": ["ambient", "indie folk", "cozy", "warm", "minimalist"]
+  },
+  {
+    "artist_name": "Neon Theory",
+    "release_name": "The Glitch-Hop Monolith",
+    "release_date": "2023-12-01",
+    "description": "A futuristic hip-hop framework layered with bitcrushed synths, vocal stutters, and thumping electronic bass, detailing digital cityscapes.",
+    "reviews": [
+      "If you like Flying Lotus and experimental glitch-hop, this is a brilliant, chaotic playground of sound.",
+      "It feels like my brain is being scrambled, but in the best way possible."
+    ],
+    "tags": ["electronic", "glitch-hop", "experimental", "complex", "chaotic"]
+  },
+  {
+    "artist_name": "Rust Drift",
+    "release_name": "The Sad Horizon",
+    "release_date": "2025-05-24",
+    "description": "A stripped-back acoustic folk performance consisting only of a bruised acoustic guitar and a weeping violin, mourning the past.",
+    "reviews": [
+      "A beautifully raw and intimate record that sounds like a forgotten folk session from the 1970s."
+    ],
+    "tags": ["indie folk", "Canterbury scene", "sad", "melancholy", "introspective"]
+  },
+  {
+    "artist_name": "Infinite Orbit",
+    "release_name": "The Nostalgic Whisper",
+    "release_date": "2018-02-14",
+    "description": "A nostalgic shoegaze haze built of layered fuzz pedals and half-whispered, reverb-soaked vocals, remembering childhood dreams.",
+    "reviews": [
+      "Classic My Bloody Valentine style gaze but with a warmer, more nostalgic lo-fi production style.",
+      "The vocals are completely buried, which creates a wonderful dream-like wash of sound."
+    ],
+    "tags": ["shoegaze", "dream pop", "nostalgic", "sad", "ethereal"]
+  },
+  {
+    "artist_name": "Ghost Project",
+    "release_name": "The Complex Solitude",
+    "release_date": "2020-10-02",
+    "description": "An intricate math-rock tapestry of irregular, clean-toned guitar work and complex jazz drum fills, exploring rhythmic geometries.",
+    "reviews": [
+      "An incredible math-rock record with heavy progressive jazz fusion vibes. The musicianship is absolutely top tier."
+    ],
+    "tags": ["math rock", "jazz", "fusion", "complex", "experimental"]
+  },
+  {
+    "artist_name": "Subtle Wave",
+    "release_name": "The Dream Pop Horizon",
+    "release_date": "2022-09-17",
+    "description": "A floating dream-pop structure of chorus-soaked guitars, vintage drum machines, and soft humming, capturing sunset drives.",
+    "reviews": [],
+    "tags": ["dream pop", "shoegaze", "cozy", "ethereal"]
+  },
+  {
+    "artist_name": "Prism Drift",
+    "release_name": "The Drone Monolith",
+    "release_date": "2023-03-12",
+    "description": "An intense drone soundscape crafted entirely from bowed acoustic instruments and massive tape delay loops, evoking infinite desert valleys.",
+    "reviews": [
+      "The cinematic scope of this ambient drone piece is incredible. It feels like standing on the edge of the world.",
+      "Too minimal and slow to really keep my interest, though the texture is beautiful."
+    ],
+    "tags": ["drone", "cinematic", "hypnotic", "minimalist"]
+  },
+  {
+    "artist_name": "Velvet Echo",
+    "release_name": "The Synthwave Reverie",
+    "release_date": "2019-06-25",
+    "description": "A fast-paced synthwave anthem of punchy snare drums and soaring synthesizer leads, soundtracking imaginary pixelated skylines.",
+    "reviews": [
+      "A fantastic, high-energy electronic trip that feels like a love letter to 80s arcade culture."
+    ],
+    "tags": ["synthwave", "electronic", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Crystalline Drift",
+    "release_name": "The Cinematic Void",
+    "release_date": "2024-02-15",
+    "description": "A dark, dramatic score constructed from orchestral brass, pulsing synthesizer clocks, and deep tension, framing cold futuristic films.",
+    "reviews": [
+      "A massive, bleak orchestral drone that sounds like a Hans Zimmer sci-fi score. Highly dramatic and complex.",
+      "An incredible atmosphere that is unfortunately ruined by a few too many repetitive synth tracks."
+    ],
+    "tags": ["drone", "cinematic", "bleak", "experimental", "complex"]
+  },
+  {
+    "artist_name": "Glitch Wave",
+    "release_name": "The Lo-Fi Decay",
+    "release_date": "2021-01-08",
+    "description": "A nostalgic lo-fi project made from dust-covered jazz samples, soft acoustic drums, and vinyl crackles, perfect for rainy afternoons.",
+    "reviews": [],
+    "tags": ["lo-fi", "jazz", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Aether Drift",
+    "release_name": "The Shoegaze Shadow",
+    "release_date": "2025-07-07",
+    "description": "An intense wall of shoegaze fuzz, buried female vocals, and thumping rock rhythms, capturing the beauty of cloudy weather.",
+    "reviews": [
+      "Heavy shoegaze with some subtle post-punk dynamics. It's loud, fuzzy, and incredibly beautiful.",
+      "The guitars are absolutely massive, but the songwriting itself is slightly generic."
+    ],
+    "tags": ["shoegaze", "post-punk", "dream pop", "sad", "melancholy"]
+  },
+  {
+    "artist_name": "Static Project",
+    "release_name": "The Warm Monolith",
+    "release_date": "2020-01-20",
+    "description": "A heavy post-rock build with dramatic guitar crescendos and thunderous live drum kits, representing absolute catharsis.",
+    "reviews": [
+      "Reminds me of Mogwai's most explosive moments. It has a beautiful, slow-burning progression that pays off massively.",
+      "A great post-rock release, but it does follow the quiet-loud-quiet formula a bit too closely."
+    ],
+    "tags": ["post-rock", "cinematic", "complex", "warm", "melancholy"]
+  },
+  {
+    "artist_name": "Subtle Frequency",
+    "release_name": "The Introspective Whisper",
+    "release_date": "2023-11-28",
+    "description": "An introspective ambient collection of delicate piano notes, warm synthesizer waves, and whispering winds, contemplating winter.",
+    "reviews": [
+      "A gorgeous, minimalist piano ambient album that is perfect for late-night reflection."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "introspective"]
+  },
+  {
+    "artist_name": "Infinite Theory",
+    "release_name": "The Darkwave Horizon",
+    "release_date": "2022-04-18",
+    "description": "A pulsating darkwave landscape of industrial basslines, sharp synthesizer stabs, and detached male vocals, illustrating neon-lit alleyways.",
+    "reviews": [],
+    "tags": ["darkwave", "post-punk", "gritty", "bleak", "sad"]
+  },
+  {
+    "artist_name": "Solar Drift",
+    "release_name": "The Minimalist Decay",
+    "release_date": "2019-12-05",
+    "description": "A stripped-back synthesizer study using slow, evolving ambient notes and gentle pulse waves, capturing silence.",
+    "reviews": [
+      "Very cold and minimalist electronic drone. It is hypnotic but might be too sparse for some.",
+      "Perfect background music for deep-focus programming or writing."
+    ],
+    "tags": ["ambient", "drone", "minimalist", "electronic", "hypnotic"]
+  },
+  {
+    "artist_name": "Lunar Drift",
+    "release_name": "The Sad Reverie",
+    "release_date": "2024-09-30",
+    "description": "A heartbreaking indie-folk session of fingerpicked acoustic guitar, weeping lap steel, and intimate vocals, writing about grief.",
+    "reviews": [
+      "A deeply moving, heartbreaking folk record that feels incredibly intimate.",
+      "The violin work on the final track is absolutely devastating."
+    ],
+    "tags": ["indie folk", "sad", "melancholy", "introspective"]
+  },
+  {
+    "artist_name": "Crystalline Symphony",
+    "release_name": "The Kinetic Monolith",
+    "release_date": "2018-07-02",
+    "description": "A mechanical construct of math-rock guitar rhythms, tight drums, and sparkling synthesizer chimes, exploring complex patterns.",
+    "reviews": [],
+    "tags": ["math rock", "complex", "minimalist", "experimental"]
+  },
+  {
+    "artist_name": "Aether Collective",
+    "release_name": "The Glitch-Hop Echoes",
+    "release_date": "2021-06-18",
+    "description": "An energetic soundscape of glitched vocal chops, heavy 808 sub-bass, and futuristic chiptune melodies, simulating neon gaming halls.",
+    "reviews": [
+      "Highly creative glitch-hop that borders on IDM. It's chaotic, fast, and incredibly well-produced.",
+      "There is a cool jazz fusion undercurrent to some of the synth chords used here."
+    ],
+    "tags": ["glitch-hop", "electronic", "jazz", "fusion", "complex"]
+  },
+  {
+    "artist_name": "Velvet Engine",
+    "release_name": "The Shoegaze Horizon",
+    "release_date": "2025-03-11",
+    "description": "A warm blanket of dreamy fuzz, sweeping synth pads, and hazy male vocals, capturing the transition from dawn to daylight.",
+    "reviews": [
+      "A gorgeous, sun-drenched shoegaze record that sounds like Slowdive on a warm beach."
+    ],
+    "tags": ["shoegaze", "dream pop", "warm", "ethereal", "nostalgic"]
+  },
+  {
+    "artist_name": "Static Ghost",
+    "release_name": "The Drone Solitude",
+    "release_date": "2022-02-14",
+    "description": "A deep drone landscape made of layered modular synthesizers and filtered industrial field recordings, capturing mechanical sleep.",
+    "reviews": [
+      "A brilliant ambient-drone atmosphere that feels cold, mechanical, and infinitely vast.",
+      "If you like Krautrock and dark ambient synth work, this is a masterpiece."
+    ],
+    "tags": ["drone", "Krautrock", "ambient", "minimalist", "bleak"]
+  },
+  {
+    "artist_name": "Prism Symphony",
+    "release_name": "The Lo-Fi Echoes",
+    "release_date": "2020-09-09",
+    "description": "A dusty, slow-tempo collection of warm electric piano chords, soft vinyl hiss, and distant children's laughter, remembering summers.",
+    "reviews": [],
+    "tags": ["lo-fi", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Rust Project",
+    "release_name": "The Gritty Gravity",
+    "release_date": "2023-05-15",
+    "description": "A massive wall of dark, heavy distortion, slow metal drums, and whispering vocals, exploring abandoned heavy industries.",
+    "reviews": [
+      "An incredibly heavy, bleak noise rock record. It's ugly, slow, and absolutely brilliant.",
+      "The production is heavily distorted, making it a difficult but rewarding listen."
+    ],
+    "tags": ["noise rock", "experimental", "gritty", "bleak", "sad"]
+  },
+  {
+    "artist_name": "Ghost Drift",
+    "release_name": "The Post-Rock Monolith",
+    "release_date": "2019-12-25",
+    "description": "An epic post-rock journey built with slowly building guitars, triumphant brass, and explosive drum rolls, describing massive mountain ranges.",
+    "reviews": [
+      "Reminds me of Godspeed You! Black Emperor at their most triumphant. The violin integration is perfect.",
+      "An epic cinematic experience from start to finish."
+    ],
+    "tags": ["post-rock", "cinematic", "complex", "warm"]
+  },
+  {
+    "artist_name": "Subtle Orbit",
+    "release_name": "The Minimalist Drift",
+    "release_date": "2024-05-08",
+    "description": "A simple, beautiful collection of solo Rhodes piano loops and ticking clock sounds, capturing the passage of time.",
+    "reviews": [
+      "A peaceful, warm minimalist study that is perfect for clearing your mind."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "introspective"]
+  },
+  {
+    "artist_name": "Lunar Project",
+    "release_name": "The Dream Pop Horizon",
+    "release_date": "2021-08-05",
+    "description": "A glistening dream-pop record featuring jangly chorus-heavy guitars, pulsing basslines, and angelic female vocals, looking out at the sea.",
+    "reviews": [],
+    "tags": ["dream pop", "shoegaze", "ethereal", "cozy"]
+  },
+  {
+    "artist_name": "Solar Wave",
+    "release_name": "The Complex Solitude",
+    "release_date": "2018-11-27",
+    "description": "A intricate puzzle of math-rock guitar tapping, acoustic piano, and irregular drum patterns, mapping geometric thoughts.",
+    "reviews": [
+      "A brilliant, highly complex progressive rock release. The time signature changes are insane.",
+      "The drumming has a fantastic jazz fusion swing to it, elevating the guitar tapping."
+    ],
+    "tags": ["math rock", "progressive rock", "jazz", "fusion", "complex"]
+  },
+  {
+    "artist_name": "Infinite Theory",
+    "release_name": "The Darkwave Decay",
+    "release_date": "2023-01-07",
+    "description": "A pulsating, coldwave gothic landscape with heavy analog drums, dark bass synths, and haunting baritone vocals, navigating dark clubs.",
+    "reviews": [
+      "A fantastic, dark gothic trip that sounds like Joy Division meets modern darkwave.",
+      "The vocals are highly expressive and dark, adding to the grim, hypnotic aesthetic."
+    ],
+    "tags": ["darkwave", "post-punk", "gritty", "bleak", "sad"]
+  },
+  {
+    "artist_name": "Aether Orbit",
+    "release_name": "The Synthwave Reverie",
+    "release_date": "2020-04-03",
+    "description": "A nostalgic synthwave tribute with punchy basslines, warm neon brass stabs, and starry synth leads, simulating arcade nights.",
+    "reviews": [],
+    "tags": ["synthwave", "electronic", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Static Project",
+    "release_name": "The Ambient Solitude",
+    "release_date": "2022-07-07",
+    "description": "A quiet ambient album consisting only of soft synth pads and field recordings of wind rustling pine trees, finding comfort in quiet.",
+    "reviews": [
+      "A beautifully quiet, minimalist record that captures the lonely peace of a winter forest.",
+      "Deeply therapeutic ambient music that is incredibly cozy."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "ethereal"]
+  },
+  {
+    "artist_name": "Prism Drift",
+    "release_name": "The Lo-Fi Horizon",
+    "release_date": "2025-10-01",
+    "description": "A cozy, dust-laden collection of slow hip-hop loops, warm string samples, and vinyl static, soundtracking slow mornings.",
+    "reviews": [
+      "The warm jazz chords and dusty textures make this an incredibly cozy lo-fi release.",
+      "Perfect for lazy Sunday mornings."
+    ],
+    "tags": ["lo-fi", "jazz", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Velvet Symphony",
+    "release_name": "The Drone Gravity",
+    "release_date": "2019-10-31",
+    "description": "A dark, intense drone record using sub-bass frequencies and slow-moving cello textures, embodying pressure of deep oceans.",
+    "reviews": [
+      "A massive, claustrophobic industrial drone that is both terrifying and beautiful.",
+      "This is too dark and experimental for casual listening, but the sound design is incredible."
+    ],
+    "tags": ["drone", "cinematic", "experimental", "bleak", "complex"]
+  },
+  {
+    "artist_name": "Crystalline Theory",
+    "release_name": "The Post-Rock Monolith",
+    "release_date": "2024-12-18",
+    "description": "An explosive post-rock exploration with cascading delays, soaring violin melodies, and heavy live drumming, reflecting on natural giants.",
+    "reviews": [],
+    "tags": ["post-rock", "cinematic", "complex", "warm"]
+  },
+  {
+    "artist_name": "Glitch Drift",
+    "release_name": "The Glitch-Hop Entropy",
+    "release_date": "2021-03-22",
+    "description": "A complex math-electronic hybrid filled with glitchy sound bytes, irregular synth lines, and massive bass, detailing broken tech.",
+    "reviews": [
+      "A chaotic, experimental electronic record that feels like a glitchy computer coming to life.",
+      "Highly complex, but the lack of melody makes it a tough repeat listen."
+    ],
+    "tags": ["glitch-hop", "electronic", "experimental", "complex", "chaotic"]
+  },
+  {
+    "artist_name": "Rust Wave",
+    "release_name": "The Shoegaze Shadow",
+    "release_date": "2018-07-14",
+    "description": "A distorted, warm shoegaze haze built with massive fuzzy guitars, distant muffled drums, and soft vocal humming, capturing warm haze.",
+    "reviews": [
+      "A gorgeous wall of shoegaze fuzz that sounds like early My Bloody Valentine. The vocals are beautifully buried.",
+      "A great gazey release that doesn't reinvent the wheel but executes it perfectly."
+    ],
+    "tags": ["shoegaze", "dream pop", "warm", "sad", "melancholy"]
+  },
+  {
+    "artist_name": "Subtle Echo",
+    "release_name": "The Cinematic Void",
+    "release_date": "2025-04-02",
+    "description": "A tense cinematic soundscape of acoustic string instruments, fast clock clicks, and deep industrial growls, describing night operations.",
+    "reviews": [
+      "Highly dramatic, dark sci-fi cinematic scoring. It builds an incredible sense of tension."
+    ],
+    "tags": ["drone", "cinematic", "experimental", "complex", "gritty"]
+  },
+  {
+    "artist_name": "Solar Orbit",
+    "release_name": "The Cozy Whisper",
+    "release_date": "2020-03-29",
+    "description": "A warm acoustic indie-folk album of fingerpicked guitar, quiet whispers, and gentle rain field recordings, bringing warmth.",
+    "reviews": [],
+    "tags": ["indie folk", "Canterbury scene", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Infinite Project",
+    "release_name": "The Ethereal Echoes",
+    "release_date": "2022-12-01",
+    "description": "A sparkling dream-pop record featuring cosmic synths, bright guitars, and airy vocals, flying through virtual skyways.",
+    "reviews": [
+      "A beautifully bright, optimistic dream-pop release with stunning vocal harmonies.",
+      "It has a wonderfully cozy and nostalgic warmth to it."
+    ],
+    "tags": ["dream pop", "ethereal", "cozy", "warm"]
+  },
+  {
+    "artist_name": "Lunar Drift",
+    "release_name": "The Darkwave Horizon",
+    "release_date": "2019-06-30",
+    "description": "A fast-paced gothic darkwave rhythm built around deep basslines, synthetic string ensembles, and echoing vocals, running through foggy woods.",
+    "reviews": [
+      "The bass pacing is intense, and the drum production is top-notch, though the lyrics are a bit edgy."
+    ],
+    "tags": ["darkwave", "post-punk", "gritty", "bleak", "sad"]
+  },
+  {
+    "artist_name": "Aether Theory",
+    "release_name": "The Minimalist Solitude",
+    "release_date": "2024-05-15",
+    "description": "A serene minimal electronic study utilizing solo piano, soft ticking delays, and warm atmospheric beds, framing deep focus.",
+    "reviews": [
+      "A peaceful, focus-oriented electronic minimalist study that is deeply therapeutic.",
+      "It builds a quiet, cozy atmosphere that is perfect for reading or writing."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "introspective"]
+  },
+  {
+    "artist_name": "Static Drift",
+    "release_name": "The Synthwave Reverie",
+    "release_date": "2021-05-08",
+    "description": "A vibrant synthwave voyage filled with analog synth solos, upbeat drum patterns, and starry backing tracks, chasing neon stars.",
+    "reviews": [],
+    "tags": ["synthwave", "electronic", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Prism Project",
+    "release_name": "The Ambient Solitude",
+    "release_date": "2018-11-27",
+    "description": "A quiet ambient drift constructed from field recordings of a forest stream and slow-blooming synthesizer chords, tracing nature.",
+    "reviews": [
+      "Beautiful, minimalist organic ambient music that sounds like a quiet river in winter.",
+      "Deeply relaxing and incredibly cozy."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "ethereal"]
+  },
+  {
+    "artist_name": "Velvet Drift",
+    "release_name": "The Lo-Fi Horizon",
+    "release_date": "2025-11-03",
+    "description": "A slow, dusty lo-fi set composed of vintage acoustic guitar samples, quiet room static, and warm electric bass, celebrating winter warmth.",
+    "reviews": [
+      "A lovely, cozy lo-fi project with some wonderful warm jazz chords under the static.",
+      "Highly recommended for quiet evenings at home."
+    ],
+    "tags": ["lo-fi", "jazz", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Crystalline Ensemble",
+    "release_name": "The Drone Gravity",
+    "release_date": "2020-08-14",
+    "description": "An intense, slow-moving drone voyage of bowed acoustic strings and massive low-end modular frequencies, describing empty architecture.",
+    "reviews": [
+      "A massive, experimental drone that feels cold, lonely, and deeply cinematic."
+    ],
+    "tags": ["drone", "cinematic", "experimental", "bleak", "complex"]
+  },
+  {
+    "artist_name": "Glitch Theory",
+    "release_name": "The Post-Rock Monolith",
+    "release_date": "2023-02-20",
+    "description": "A massive post-rock crescendo containing delay-drenched guitars, deep strings, and thunderous acoustic drums, mapping starry peaks.",
+    "reviews": [],
+    "tags": ["post-rock", "cinematic", "complex", "warm"]
+  },
+  {
+    "artist_name": "Rust Orbit",
+    "release_name": "The Glitch-Hop Entropy",
+    "release_date": "2022-03-11",
+    "description": "An erratic electronic journey structured with glitched industrial machinery, heavy synth brass, and distorted beats, modeling broken systems.",
+    "reviews": [
+      "A brilliant, chaotic glitch-hop record that sounds like a broken industrial computer.",
+      "It's incredibly complex and gritty, but definitely not for everyone."
+    ],
+    "tags": ["glitch-hop", "electronic", "experimental", "complex", "gritty"]
+  },
+  {
+    "artist_name": "Subtle Symphony",
+    "release_name": "The Shoegaze Shadow",
+    "release_date": "2019-09-24",
+    "description": "A gorgeous shoegaze swell using heavy distorted guitars, ethereal female whispers, and pounding live drumming, modeling ocean fog.",
+    "reviews": [
+      "An absolutely massive wall of shoegaze fuzz that sounds like early My Bloody Valentine.",
+      "The vocals are beautifully buried in the mix, creating a wonderfully dream-like atmosphere."
+    ],
+    "tags": ["shoegaze", "dream pop", "warm", "sad", "melancholy"]
+  },
+  {
+    "artist_name": "Solar Drift",
+    "release_name": "The Cinematic Void",
+    "release_date": "2024-01-05",
+    "description": "A haunting dramatic score with heavy industrial brass, ticking clocks, and deep ambient tension, soundtracking night operations.",
+    "reviews": [
+      "A tense, dark cinematic score that builds an incredible sense of dramatic pressure."
+    ],
+    "tags": ["drone", "cinematic", "experimental", "complex", "gritty"]
+  },
+  {
+    "artist_name": "Infinite Drift",
+    "release_name": "The Cozy Whisper",
+    "release_date": "2021-09-19",
+    "description": "A quiet indie-folk collection with delicate acoustic picking, soft vocals, and forest birds chirping, radiating coziness.",
+    "reviews": [],
+    "tags": ["indie folk", "Canterbury scene", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Lunar Orbit",
+    "release_name": "The Ethereal Echoes",
+    "release_date": "2018-04-05",
+    "description": "A sparkling dream-pop record built around shimmering vocal loops, light synthesizer pads, and driving drum patterns, soaring over islands.",
+    "reviews": [
+      "A gorgeously bright, optimistic dream-pop gem with wonderful celestial synth pads.",
+      "It has a beautifully warm, nostalgic quality that is perfect for summer."
+    ],
+    "tags": ["dream pop", "ethereal", "cozy", "warm"]
+  },
+  {
+    "artist_name": "Aether Project",
+    "release_name": "The Darkwave Horizon",
+    "release_date": "2025-07-28",
+    "description": "A fast, cold darkwave rhythm featuring analog synthesizer leads, punchy drum machine hits, and deep baritone vocals, navigating rain.",
+    "reviews": [
+      "A fantastic, driving darkwave piece with very tight synth percussion."
+    ],
+    "tags": ["darkwave", "post-punk", "gritty", "bleak", "sad"]
+  },
+  {
+    "artist_name": "Static Project",
+    "release_name": "The Minimalist Solitude",
+    "release_date": "2020-02-12",
+    "description": "A focus-oriented minimal electronica soundscape built with solo upright piano, soft delays, and warm room-tone hums, tracking focus.",
+    "reviews": [
+      "A serene, beautiful minimalist study that is perfect for late-night focus.",
+      "Deeply calming and quiet ambient work."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "introspective"]
+  },
+  {
+    "artist_name": "Prism Wave",
+    "release_name": "The Synthwave Reverie",
+    "release_date": "2023-05-18",
+    "description": "A retro synthwave escape utilizing punchy synthesizer brass, fast analog basslines, and bright synth pads, soundtracking neon drag racing.",
+    "reviews": [],
+    "tags": ["synthwave", "electronic", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Velvet Project",
+    "release_name": "The Ambient Solitude",
+    "release_date": "2022-10-31",
+    "description": "A quiet, warm ambient drift composed of acoustic guitar strums and peaceful field recordings of a mountain stream, capturing nature.",
+    "reviews": [
+      "A gorgeous, minimalist organic ambient record that sounds like a quiet winter morning.",
+      "Deeply peaceful and incredibly cozy."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "ethereal"]
+  },
+  {
+    "artist_name": "Crystalline Symphony",
+    "release_name": "The Lo-Fi Horizon",
+    "release_date": "2019-12-05",
+    "description": "A warm, dusty lo-fi set made with tape-warped guitar loops, soft vinyl snap, and smooth organic basslines, soundtracking rain.",
+    "reviews": [
+      "A lovely, cozy lo-fi release with some wonderful warm jazz guitar chords under the tape static.",
+      "Highly recommended for quiet, rainy afternoons at home."
+    ],
+    "tags": ["lo-fi", "jazz", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Glitch Wave",
+    "release_name": "The Drone Gravity",
+    "release_date": "2024-08-15",
+    "description": "A heavy drone experiment built with sub-bass synthesizers and echoing bow-scraped cellos, describing dark architecture.",
+    "reviews": [
+      "A massive, claustrophobic industrial drone that feels heavy and cinematic."
+    ],
+    "tags": ["drone", "cinematic", "experimental", "bleak", "complex"]
+  },
+  {
+    "artist_name": "Rust Project",
+    "release_name": "The Post-Rock Monolith",
+    "release_date": "2021-03-10",
+    "description": "An explosive post-rock cascade constructed with delay pedals, heavy live rock drums, and soaring strings, looking at mountains.",
+    "reviews": [],
+    "tags": ["post-rock", "cinematic", "complex", "warm"]
+  },
+  {
+    "artist_name": "Subtle Ghost",
+    "release_name": "The Glitch-Hop Entropy",
+    "release_date": "2018-01-20",
+    "description": "A complex electronic tapestry containing bitcrushed sounds, modular glitches, and booming sub bass rhythms, describing digital cities.",
+    "reviews": [
+      "An incredibly creative glitch-hop project that borders on IDM. It's complex, chaotic, and very well-produced.",
+      "There is a cool progressive electronic vibe to some of these glitched melodies."
+    ],
+    "tags": ["glitch-hop", "electronic", "experimental", "complex", "chaotic"]
+  },
+  {
+    "artist_name": "Solar Drift",
+    "release_name": "The Shoegaze Shadow",
+    "release_date": "2025-09-30",
+    "description": "A massive fuzzy wall of sound featuring distorted dream guitars, angelic female hums, and thumping drumming, detailing sunrise cloudways.",
+    "reviews": [
+      "A beautiful, warm fuzzy shoegaze swell that sounds like early My Bloody Valentine.",
+      "The vocals are gorgeous but completely drowned out by the fuzzy guitar distortion."
+    ],
+    "tags": ["shoegaze", "dream pop", "warm", "sad", "melancholy"]
+  },
+  {
+    "artist_name": "Infinite Echo",
+    "release_name": "The Cinematic Void",
+    "release_date": "2020-04-22",
+    "description": "A dark cinematic soundscape of acoustic string ensembles, fast metronomes, and deep synthesizer pads, describing night security.",
+    "reviews": [
+      "A tense, dark cinematic score that builds an incredible sense of atmospheric pressure."
+    ],
+    "tags": ["drone", "cinematic", "experimental", "complex", "gritty"]
+  },
+  {
+    "artist_name": "Lunar Theory",
+    "release_name": "The Cozy Whisper",
+    "release_date": "2023-11-20",
+    "description": "A warm acoustic folk landscape featuring gentle guitar chords, hushed vocals, and crackling fireplace sounds, creating ultimate comfort.",
+    "reviews": [],
+    "tags": ["indie folk", "Canterbury scene", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Aether Project",
+    "release_name": "The Ethereal Echoes",
+    "release_date": "2022-04-03",
+    "description": "A glistening dream-pop release layered with cosmic synths, chime loops, and airy female vocals, mapping starry flights.",
+    "reviews": [
+      "A gorgeously bright, optimistic dream-pop gem with wonderful airy vocal harmonies.",
+      "It has a beautifully warm, cozy quality to it."
+    ],
+    "tags": ["dream pop", "ethereal", "cozy", "warm"]
+  },
+  {
+    "artist_name": "Static Wave",
+    "release_name": "The Darkwave Horizon",
+    "release_date": "2019-10-31",
+    "description": "A driving darkwave piece built around heavy synth basslines, industrial rhythms, and hollow vocals, navigating cold alleyways.",
+    "reviews": [
+      "The mood here is phenomenally bleak; it rivals even early post-punk classics in its coldness."
+    ],
+    "tags": ["darkwave", "post-punk", "gritty", "bleak", "sad"]
+  },
+  {
+    "artist_name": "Prism Drift",
+    "release_name": "The Minimalist Solitude",
+    "release_date": "2024-10-05",
+    "description": "A beautiful focusing soundscape made of solo upright piano, soft delayed taps, and quiet background winds, supporting study.",
+    "reviews": [
+      "A serene, beautiful minimalist study that is perfect for late-night focus.",
+      "Deeply calming and quiet ambient work."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "introspective"]
+  },
+  {
+    "artist_name": "Velvet Drift",
+    "release_name": "The Synthwave Reverie",
+    "release_date": "2021-03-22",
+    "description": "A high-tempo retro synthwave journey containing sharp synthesizer brass, sweeping drum machine rhythms, and flying leads, modeling night highways.",
+    "reviews": [],
+    "tags": ["synthwave", "electronic", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Crystalline Orbit",
+    "release_name": "The Ambient Solitude",
+    "release_date": "2018-07-14",
+    "description": "A calm, beautiful ambient wave of delay guitar loops and field recordings of wind rustling forest branches, tracking mountains.",
+    "reviews": [
+      "A great choice for pure ambient meditation."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "ethereal"]
+  },
+  {
+    "artist_name": "Glitch Drift",
+    "release_name": "The Lo-Fi Horizon",
+    "release_date": "2025-04-02",
+    "description": "A soft, tape-saturated lo-fi project built with warm Rhodes piano loops, light crackle, and acoustic percussion, accompanying rainy mornings.",
+    "reviews": [
+      "A soft, fuzzy soundscape that keeps you warm."
+    ],
+    "tags": ["lo-fi", "jazz", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Rust Project",
+    "release_name": "The Drone Gravity",
+    "release_date": "2020-12-18",
+    "description": "A massive low-frequency drone build with slow bowed strings, deep analog synth oscillators, and industrial scrapes, soundtracking mechanical halls.",
+    "reviews": [
+      "It mimics some dark cavernous hum perfectly."
+    ],
+    "tags": ["drone", "cinematic", "experimental", "bleak", "complex"]
+  },
+  {
+    "artist_name": "Subtle Wave",
+    "release_name": "The Post-Rock Monolith",
+    "release_date": "2023-09-09",
+    "description": "An epic post-rock soundscape featuring echoing guitar structures, sweeping cello, and crashing rock drumming, modeling massive cliffs.",
+    "reviews": [],
+    "tags": ["post-rock", "cinematic", "complex", "warm"]
+  },
+  {
+    "artist_name": "Solar Project",
+    "release_name": "The Glitch-Hop Entropy",
+    "release_date": "2022-01-25",
+    "description": "An intricate glitched-electronic release composed of broken chiptune loops, heavy 808 subs, and computer sounds, illustrating data oceans.",
+    "reviews": [
+      "If glitch is your thing, you will find plenty of digital gold here."
+    ],
+    "tags": ["glitch-hop", "electronic", "experimental", "complex", "chaotic"]
+  },
+  {
+    "artist_name": "Infinite Theory",
+    "release_name": "The Shoegaze Shadow",
+    "release_date": "2019-06-30",
+    "description": "A heavy, warm fuzzy shoegaze piece with layered dream guitars, soaring female delays, and driving tempos, soundtracking clouds.",
+    "reviews": [
+      "This is pure auditory sunshine filtered through dense static."
+    ],
+    "tags": ["shoegaze", "dream pop", "warm", "sad", "melancholy"]
+  },
+  {
+    "artist_name": "Lunar Echo",
+    "release_name": "The Cinematic Void",
+    "release_date": "2024-05-15",
+    "description": "A dark, tense cinematic tracking featuring heavy horn sections, fast metallic clockworks, and deep synthesizer pads, soundtracking secret moves.",
+    "reviews": [
+      "It acts as a fantastic sonic backdrop for an intense psychological thriller."
+    ],
+    "tags": ["drone", "cinematic", "experimental", "complex", "gritty"]
+  },
+  {
+    "artist_name": "Aether Wave",
+    "release_name": "The Cozy Whisper",
+    "release_date": "2021-05-08",
+    "description": "A cozy, warm acoustic folk album of fingerpicked guitar chords, hushed lyrics, and mountain river field recordings, channeling warm nights.",
+    "reviews": [],
+    "tags": ["indie folk", "Canterbury scene", "cozy", "warm", "nostalgic"]
+  },
+  {
+    "artist_name": "Static Project",
+    "release_name": "The Ethereal Echoes",
+    "release_date": "2018-11-27",
+    "description": "A sparkling dream-pop fantasy composed of high synthesizer pads, light metallic chimes, and airy female vocals, soaring over virtual clouds.",
+    "reviews": [
+      "It almost feels too airy at times, but the solid bass work anchors it safely."
+    ],
+    "tags": ["dream pop", "ethereal", "cozy", "warm"]
+  },
+  {
+    "artist_name": "Prism Symphony",
+    "release_name": "The Darkwave Horizon",
+    "release_date": "2025-11-03",
+    "description": "A dark gothic darkwave tracking with heavy analog synthesizer lines, crisp drum machines, and echoing baritone vocals, traveling rain streets.",
+    "reviews": [
+      "An incredibly icy gothic journey that really captures the classic darkwave feel."
+    ],
+    "tags": ["darkwave", "post-punk", "gritty", "bleak", "sad"]
+  },
+  {
+    "artist_name": "Velvet Project",
+    "release_name": "The Minimalist Solitude",
+    "release_date": "2020-08-14",
+    "description": "A peaceful minimal classical release featuring solo grand piano, light delays, and warm room sounds, aiding midnight focus.",
+    "reviews": [
+      "The subtle use of room tone and natural wood creaks makes this feel so present."
+    ],
+    "tags": ["ambient", "minimalist", "cozy", "introspective"]
+  },
+  {
+    "artist_name": "Crystalline Wave",
+    "release_name": "The Synthwave Reverie",
+    "release_date": "2023-02-20",
+    "description": "A bright, upbeat retro synthwave journey containing fast synthetic bass riffs, analog brass accents, and glowing leads, driving neon cityways.",
+    "reviews": [],
+    "tags": ["synthwave", "electronic", "warm", "nostalgic"]
+  }
+]

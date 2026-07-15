@@ -1,6 +1,20 @@
 var builder = WebApplication.CreateBuilder(args);
 
+//  Add Distributed Memory Cache and Session Services
+builder.Services.AddDistributedMemoryCache(); // Stores sessions in web server memory
+builder.Services.AddSession(options =>
+{
+    options.IdleTimeout = TimeSpan.FromMinutes(30); // Session expires after 30 minutes of inactivity
+    options.Cookie.HttpOnly = true;                // Security: JavaScript cannot read this cookie
+    options.Cookie.IsEssential = true;             // Essential for anonymous chat tracking
+    options.Cookie.SecurePolicy = CookieSecurePolicy.Always; // HTTPS only
+});
+
 builder.Services.AddControllersWithViews();
+
+// Dependency injection
+builder.Services.AddScoped<IAISearchService, AISearchService>();
+builder.Services.AddScoped<IMusicAgent, MusicAgent>();
 
 // Swagger
 builder.Services.AddEndpointsApiExplorer();
@@ -32,9 +46,9 @@ else
     app.UseExceptionHandler("/Home/Error");
     app.UseHsts();
 }
+app.UseSession();
 
 app.UseHttpsRedirection();
-
 app.UseStaticFiles();
 app.UseRouting();
 app.UseAuthorization();
