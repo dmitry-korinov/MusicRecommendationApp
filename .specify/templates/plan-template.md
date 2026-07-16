@@ -40,7 +40,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- Scope Gate: Every planned change maps to an explicit requirement in spec.md.
+- Boundary Gate: Plan lists explicit out-of-scope items and avoids unrelated work.
+- Test-Project Gate: Production hardening is included only when spec-required.
+- Minimal Change Gate: File impact is the smallest practical footprint.
+- Traceability Gate: Non-trivial decisions include rationale and affected paths.
 
 ## Project Structure
 

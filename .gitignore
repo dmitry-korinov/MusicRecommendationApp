@@ -14,12 +14,15 @@ packages/
 # Node.js/TypeScript
 node_modules/
 dist/
+build/
 dist-ssr/
 *.local
+.env*
 
 # IDE and Editor
 .vscode/
 .idea/
+.DS_Store
 *.swp
 *.swo
 *.sw?
