@@ -1,4 +1,6 @@
 using Microsoft.Extensions.Options;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.AI;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -21,7 +23,28 @@ builder.Services.AddOptions<FoundryAgentOptions>()
 
 // Dependency injection
 builder.Services.AddScoped<IAISearchService, AISearchService>();
+builder.Services.AddScoped<IScopedEmbeddingCache, ScopedEmbeddingCache>();
 builder.Services.AddScoped<IMusicAgent, MusicAgent>();
+builder.Services.AddDbContext<MusicDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("MusicDatabase")));
+builder.Services.AddScoped<IMusicDatabase, AzureSqlMusicDatabase>();
+builder.Services.AddSingleton<AITool>(sp =>
+{
+    var methodInfo = typeof(AISearchService).GetMethod(nameof(AISearchService.SearchByFullDescriptionAsync))!;
+
+    return AIFunctionFactory.Create(
+        methodInfo,
+        createInstanceFunc: (arguments) =>
+        {
+            // Crucial: When the AI calls this tool, fetch the current request's scoped service!
+            var scopeProvider = arguments.Services 
+                ?? throw new InvalidOperationException("No execution scope found.");
+            
+            return scopeProvider.GetRequiredService<AISearchService>();
+        }
+    );
+});
+
 
 // Swagger
 builder.Services.AddEndpointsApiExplorer();
@@ -39,6 +62,12 @@ builder.Services.AddCors(options =>
 });
 
 var app = builder.Build();
+
+await using (AsyncServiceScope seedScope = app.Services.CreateAsyncScope())
+{
+    IMusicDatabase musicDatabase = seedScope.ServiceProvider.GetRequiredService<IMusicDatabase>();
+    await musicDatabase.EnsureSeededAsync();
+}
 
 if (app.Environment.IsDevelopment())
 {

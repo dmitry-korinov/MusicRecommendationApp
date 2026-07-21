@@ -1,17 +1,31 @@
-using System.Text.Json.Serialization;
+using System.ComponentModel.DataAnnotations.Schema;
+using Microsoft.Data.SqlTypes;
 
-internal class Release
+public class Release
 {
-    [JsonPropertyName("artist_name")]
+    public Guid Id { get; set; }
+
+    [Column(TypeName = "vector(1536)")]
+    public SqlVector<float> FullReleaseEmbedding { get; set; } = default!;
+
+    [Column(TypeName = "vector(1536)")]
+    public SqlVector<float> ReleaseDescriptionEmbedding { get; set; } = default!;
+
+    [Column(TypeName = "vector(1536)")]
+    public SqlVector<float> ReviewsEmbedding { get; set; } = default!;
+
+    [Column(TypeName = "vector(1536)")]
+    public SqlVector<float> TagsEmbedding { get; set; } = default!;
+
     public string ArtistName { get; set; } = string.Empty;
-    [JsonPropertyName("release_name")]
+
     public string ReleaseName { get; set; } = string.Empty;
-    [JsonPropertyName("release_date")]
+
     public DateTime ReleaseDate { get; set; } = DateTime.MinValue;
-    [JsonPropertyName("description")]
+
     public string Description { get; set; } = string.Empty;
-    [JsonPropertyName("reviews")]
-    public List<string> Reviews { get; set; } = new List<string>();
-    [JsonPropertyName("tags")]
-    public List<string> Tags { get; set; } = new List<string>();
+
+    public List<ReleaseReview> Reviews { get; set; } = new();
+
+    public List<ReleaseTag> Tags { get; set; } = new();
 }

@@ -5,8 +5,8 @@ using Azure.AI.OpenAI;
 using Azure.AI.Projects;
 using Azure.AI.Projects.Agents;
 using Azure.Identity;
-using Microsoft.Extensions.VectorData;
 using Microsoft.Extensions.Options;
+using Microsoft.Extensions.AI;
 using OpenAI.Responses;
 
 public class MusicAgent : IMusicAgent
@@ -49,29 +49,38 @@ public class MusicAgent : IMusicAgent
         {
             conversation = await openAiClient.GetProjectConversationsClient().GetProjectConversationAsync(conversationId);
         }
-        var data = await _aiSearchService.IngestData();
-        StringBuilder stringBuilder = new StringBuilder("Here are the most relevant music releases found in the database:").AppendLine();
-        await foreach (VectorSearchResult<ReleaseVectorStoreRecord> searchResult in data.SearchAsync(userQuery, 10,
-                        new VectorSearchOptions<ReleaseVectorStoreRecord>
-                        {
-                            IncludeVectors = false
-                        }))
-        {
-            ReleaseVectorStoreRecord record = searchResult.Record;
-            stringBuilder.AppendLine($"Record:");
-            stringBuilder.AppendLine(record.ReleaseDescription);
-        }
-        stringBuilder.AppendLine("User query:").AppendLine(userQuery);
+        //IReadOnlyList<Release> searchResults = await _aiSearchService.SearchByFullDescriptionAsync(userQuery, 10);
+        //string prompt = BuildPromptFromSearchResults(searchResults, userQuery);
 
         AgentReference agentReference = new(name: _agentName, version: _agentVersion);
+        
+        
         ProjectResponsesClient responseClient = projectClient
             .ProjectOpenAIClient
             .GetProjectResponsesClientForAgent(agentReference, conversation.Id);
 
 #pragma warning disable OPENAI001
-        ResponseResult response = responseClient.CreateResponse(stringBuilder.ToString());
+        ResponseResult response = responseClient.CreateResponse(userQuery);
 #pragma warning restore OPENAI001
 
         return new MusicAgentReply(response.GetOutputText(), conversation.Id);
+    }
+
+    private static string BuildPromptFromSearchResults(IReadOnlyList<Release> searchResults, string userQuery)
+    {
+        StringBuilder stringBuilder = new StringBuilder("Here are the most relevant music releases found in the database:").AppendLine();
+        foreach (Release record in searchResults)
+        {
+            stringBuilder.AppendLine("Record:");
+            stringBuilder.AppendLine(
+                $"Artist: {record.ArtistName} - Release: {record.ReleaseName} - Date: {record.ReleaseDate} - Description: {record.Description}");
+            stringBuilder.AppendLine("Reviews:");
+            stringBuilder.AppendLine(string.Join(Environment.NewLine, record.Reviews.Select(review => review.Text)));
+            stringBuilder.AppendLine("Tags:");
+            stringBuilder.AppendLine(string.Join(Environment.NewLine, record.Tags.Select(tag => tag.Value)));
+        }
+
+        stringBuilder.AppendLine("User query:").AppendLine(userQuery);
+        return stringBuilder.ToString();
     }
 }
