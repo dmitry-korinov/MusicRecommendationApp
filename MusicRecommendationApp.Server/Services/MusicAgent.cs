@@ -15,12 +15,14 @@ public class MusicAgent : IMusicAgent
     private readonly string _agentVersion;
     private readonly string _projectEndpoint;
     
-    private readonly IAISearchService _aiSearchService;
+    private readonly IServiceProvider _serviceProvider;
+    private readonly IEnumerable<AITool> _aiTools;
 
-    public MusicAgent(IOptions<FoundryAgentOptions> options, IAISearchService aiSearchService)
+    public MusicAgent(IEnumerable<AITool> aiTools, IOptions<FoundryAgentOptions> options, IServiceProvider serviceProvider)
     {   
         FoundryAgentOptions settings = options.Value;
-        _aiSearchService = aiSearchService;
+        _serviceProvider = serviceProvider;
+        _aiTools = aiTools;
         _projectEndpoint = settings.ProjectEndpoint;
         _agentName = settings.AgentName;
         _agentVersion = settings.AgentVersion;
@@ -28,42 +30,64 @@ public class MusicAgent : IMusicAgent
 
     public async Task<MusicAgentReply> Ask(string userQuery, string conversationId)
     {
-        DefaultAzureCredentialOptions credentialOptions = new()
-        {
-            // Skip checking for Azure VM Managed Identity locally to avoid local timeout.
-            ExcludeManagedIdentityCredential = true
-        };
-        
-        AIProjectClient projectClient = new(
-            endpoint: new Uri(_projectEndpoint),
-            tokenProvider: new DefaultAzureCredential(credentialOptions));
-        
-        ProjectOpenAIClient openAiClient = projectClient.ProjectOpenAIClient;
-        ProjectConversation conversation;
+         DefaultAzureCredentialOptions credentialOptions = new()
+    {
+        // Skip checking for Azure VM Managed Identity locally to avoid local timeout.
+        ExcludeManagedIdentityCredential = true
+    };
+    
+    AIProjectClient projectClient = new(
+        endpoint: new Uri(_projectEndpoint),
+        tokenProvider: new DefaultAzureCredential(credentialOptions));
+    
+    ProjectOpenAIClient openAiClient = projectClient.ProjectOpenAIClient;
+    ProjectConversation conversation;
 
-        if (string.IsNullOrEmpty(conversationId))
-        {
-            conversation = await openAiClient.GetProjectConversationsClient().CreateProjectConversationAsync();
-        }
-        else
-        {
-            conversation = await openAiClient.GetProjectConversationsClient().GetProjectConversationAsync(conversationId);
-        }
-        //IReadOnlyList<Release> searchResults = await _aiSearchService.SearchByFullDescriptionAsync(userQuery, 10);
-        //string prompt = BuildPromptFromSearchResults(searchResults, userQuery);
+    if (string.IsNullOrEmpty(conversationId))
+    {
+        conversation = await openAiClient.GetProjectConversationsClient().CreateProjectConversationAsync();
+    }
+    else
+    {
+        conversation = await openAiClient.GetProjectConversationsClient().GetProjectConversationAsync(conversationId);
+    }
 
-        AgentReference agentReference = new(name: _agentName, version: _agentVersion);
-        
-        
-        ProjectResponsesClient responseClient = projectClient
-            .ProjectOpenAIClient
-            .GetProjectResponsesClientForAgent(agentReference, conversation.Id);
+    AgentReference agentReference = new(name: _agentName, version: _agentVersion);
+    
+    ProjectResponsesClient responseClient = projectClient
+        .ProjectOpenAIClient
+        .GetProjectResponsesClientForAgent(agentReference, conversation.Id);
 
-#pragma warning disable OPENAI001
-        ResponseResult response = responseClient.CreateResponse(userQuery);
-#pragma warning restore OPENAI001
+        // =========================================================================
+        // ─── TRANSFORMATION: ON-THE-FLY AUTOMATIC TOOL CALLING PIPELINE ───
+        // =========================================================================
 
-        return new MusicAgentReply(response.GetOutputText(), conversation.Id);
+        // 1. Convert your native responseClient to an IChatClient on-the-fly
+#pragma warning disable OPENAI001 // Type is for evaluation purposes only and is subject to change or removal in future updates. Suppress this diagnostic to proceed.
+        IChatClient rawChatClient = responseClient.AsIChatClient("gpt-5-mini"); // match your deployment name
+#pragma warning restore OPENAI001 // Type is for evaluation purposes only and is subject to change or removal in future updates. Suppress this diagnostic to proceed.
+
+        // 2. Build the local execution pipeline passing the active request's scoped ServiceProvider.
+        // This allows the pipeline to safely resolve scoped instances (like DatabaseTools & DbContext) at execution time.
+        IChatClient chatClientWithTools = new ChatClientBuilder(rawChatClient)
+        .UseFunctionInvocation() // Automatically intercepts tool requests
+        .Build(_serviceProvider); // <-- Passes the active Scoped ServiceProvider!
+
+    // 3. Configure ChatOptions with your pre-registered AITool singletons
+    ChatOptions chatOptions = new()
+    {
+        Tools = _aiTools.ToList()
+    };
+
+    // 4. Send the user query.
+    // The pipeline will contact the agent, realize it needs your DB tools, resolve the scoped 
+    // DatabaseTools instance dynamically, execute your C# code, feed the results back, 
+    // and yield the final conversational text automatically!
+    ChatResponse response = await chatClientWithTools.GetResponseAsync(userQuery, chatOptions);
+
+    // Return the final text answer generated by your agent
+    
+        return new MusicAgentReply(response.Text, conversation.Id);
     }
 
     private static string BuildPromptFromSearchResults(IReadOnlyList<Release> searchResults, string userQuery)

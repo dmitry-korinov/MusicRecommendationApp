@@ -26,7 +26,9 @@ builder.Services.AddScoped<IAISearchService, AISearchService>();
 builder.Services.AddScoped<IScopedEmbeddingCache, ScopedEmbeddingCache>();
 builder.Services.AddScoped<IMusicAgent, MusicAgent>();
 builder.Services.AddDbContext<MusicDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("MusicDatabase")));
+    options.UseSqlServer(
+        builder.Configuration.GetConnectionString("MusicDatabase"),
+        sqlServerOptions => sqlServerOptions.EnableRetryOnFailure()));
 builder.Services.AddScoped<IMusicDatabase, AzureSqlMusicDatabase>();
 builder.Services.AddSingleton<AITool>(sp =>
 {
