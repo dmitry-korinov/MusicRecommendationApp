@@ -1,19 +1,24 @@
 using System.ComponentModel.DataAnnotations.Schema;
+using System.Text.Json.Serialization;
 using Microsoft.Data.SqlTypes;
 
 public class Release
 {
     public Guid Id { get; set; }
 
+    [JsonIgnore]
     [Column(TypeName = "vector(1536)")]
     public SqlVector<float> FullReleaseEmbedding { get; set; } = default!;
 
+    [JsonIgnore]
     [Column(TypeName = "vector(1536)")]
     public SqlVector<float> ReleaseDescriptionEmbedding { get; set; } = default!;
 
+    [JsonIgnore]
     [Column(TypeName = "vector(1536)")]
     public SqlVector<float> ReviewsEmbedding { get; set; } = default!;
 
+    [JsonIgnore]
     [Column(TypeName = "vector(1536)")]
     public SqlVector<float> TagsEmbedding { get; set; } = default!;
 

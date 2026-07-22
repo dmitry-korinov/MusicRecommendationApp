@@ -30,22 +30,31 @@ builder.Services.AddDbContext<MusicDbContext>(options =>
         builder.Configuration.GetConnectionString("MusicDatabase"),
         sqlServerOptions => sqlServerOptions.EnableRetryOnFailure()));
 builder.Services.AddScoped<IMusicDatabase, AzureSqlMusicDatabase>();
-builder.Services.AddSingleton<AITool>(sp =>
+foreach (var methodName in new[]
 {
-    var methodInfo = typeof(AISearchService).GetMethod(nameof(AISearchService.SearchByFullDescriptionAsync))!;
+    nameof(AISearchService.SearchByFullDescriptionAsync),
+    nameof(AISearchService.SearchByReviewsAsync),
+    nameof(AISearchService.SearchByTagsAsync)
+})
+{
+    var capturedMethodName = methodName;
+    builder.Services.AddSingleton<AITool>(sp =>
+    {
+        var methodInfo = typeof(AISearchService).GetMethod(capturedMethodName)!;
 
-    return AIFunctionFactory.Create(
-        methodInfo,
-        createInstanceFunc: (arguments) =>
-        {
-            // Crucial: When the AI calls this tool, fetch the current request's scoped service!
-            var scopeProvider = arguments.Services 
-                ?? throw new InvalidOperationException("No execution scope found.");
-            
-            return scopeProvider.GetRequiredService<AISearchService>();
-        }
-    );
-});
+        return AIFunctionFactory.Create(
+            methodInfo,
+            createInstanceFunc: (arguments) =>
+            {
+                // Crucial: When the AI calls this tool, fetch the current request's scoped service!
+                var scopeProvider = arguments.Services
+                    ?? throw new InvalidOperationException("No execution scope found.");
+
+                return scopeProvider.GetRequiredService<IAISearchService>();
+            }
+        );
+    });
+}
 
 
 // Swagger

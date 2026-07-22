@@ -1,3 +1,5 @@
+using System.Text.Json.Serialization;
+
 public class ReleaseTag
 {
     public Guid Id { get; set; }
@@ -6,5 +8,6 @@ public class ReleaseTag
 
     public string Value { get; set; } = string.Empty;
 
+    [JsonIgnore]
     public Release Release { get; set; } = null!;
 }
