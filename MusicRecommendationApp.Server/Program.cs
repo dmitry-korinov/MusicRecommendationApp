@@ -41,16 +41,15 @@ foreach (var methodName in new[]
     builder.Services.AddSingleton<AITool>(sp =>
     {
         var methodInfo = typeof(AISearchService).GetMethod(capturedMethodName)!;
+        var scopeFactory = sp.GetRequiredService<IServiceScopeFactory>();
 
         return AIFunctionFactory.Create(
             methodInfo,
             createInstanceFunc: (arguments) =>
             {
-                // Crucial: When the AI calls this tool, fetch the current request's scoped service!
-                var scopeProvider = arguments.Services
-                    ?? throw new InvalidOperationException("No execution scope found.");
-
-                return scopeProvider.GetRequiredService<IAISearchService>();
+                // Create a new scope for this tool invocation to resolve scoped services
+                var scope = scopeFactory.CreateScope();
+                return scope.ServiceProvider.GetRequiredService<IAISearchService>();
             }
         );
     });
